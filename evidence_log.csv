@@ -1,0 +1,2 @@
+Claim,SourceFile,Region,Confidence,Status
+Possible Mild Abnormality,sample_xray.jpg,Central Chest,0.82,Verified

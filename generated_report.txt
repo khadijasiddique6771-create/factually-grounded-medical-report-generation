@@ -1,0 +1,33 @@
+FACTUALLY GROUNDED MEDICAL REPORT
+
+Patient Information
+-------------------
+Age: 55
+Gender: Male
+
+Clinical Symptoms
+-----------------
+- Chest Pain
+- Shortness of Breath
+
+Previous Report Summary
+-----------------------
+No pleural effusion.
+No acute abnormality.
+Heart size mildly enlarged.
+
+Generated Findings
+------------------
+Possible Mild Abnormality
+
+Evidence Attribution
+--------------------
+Source File: sample_xray.jpg
+Image Region: Central Chest
+Confidence: 0.82
+
+Impression
+----------
+Evidence-supported abnormality identified.
+
+Unsupported findings were automatically rejected in accordance with the zero-hallucination policy.
